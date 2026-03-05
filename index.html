@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia and Tables Practice</title>
+</head>
+
+<body>
+    <header>
+        <h1>Multimedia & HTML Tables Practice</h1>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Section 1: Images -->
+        <section>
+            <h2>1. Images</h2>
+            <p>Displaying a high-quality image from Unsplash with optimized dimensions.</p>
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&auto=format&fit=crop"
+                alt="A laptop showing code on a desk" width="400">
+            <p><em>Caption: A coding workspace.</em></p>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Audio -->
+        <section>
+            <h2>2. Audio</h2>
+            <p>Listen to a sample audio file with browser controls.</p>
+            <audio controls>
+                <source
+                    src="https://github.com/mdn/learning-area/raw/refs/heads/main/html/multimedia-and-embedding/tasks/media-embed/media/audio.mp3"
+                    type="audio/mp3">
+                <p>Your browser does not support the audio element. You can <a
+                        href="https://github.com/mdn/learning-area/raw/refs/heads/main/html/multimedia-and-embedding/tasks/media-embed/media/audio.mp3">download
+                        the file here</a>.</p>
+            </audio>
+        </section>
+
+        <hr>
+
+        <!-- Section 3: Video -->
+        <section>
+            <h2>3. Video</h2>
+            <p>A short sample video with default muting and controls enabled.</p>
+            <video width="320" height="240" controls muted>
+                <source
+                    src="https://github.com/mdn/learning-area/raw/refs/heads/main/html/multimedia-and-embedding/tasks/media-embed/media/video.mp4"
+                    type="video/mp4">
+                <source
+                    src="https://github.com/mdn/learning-area/raw/refs/heads/main/html/multimedia-and-embedding/tasks/media-embed/media/video.webm"
+                    type="video/webm">
+                <p>Your browser does not support the video tag. Please view it <a
+                        href="https://github.com/mdn/learning-area/raw/refs/heads/main/html/multimedia-and-embedding/tasks/media-embed/media/video.mp4">here</a>.
+                </p>
+            </video>
+        </section>
+
+        <hr>
+
+        <!-- Section 4: Tables -->
+        <section>
+            <h2>4. HTML Tables</h2>
+            <p>Example of a structured data table showing course modules.</p>
+            <table border="1">
+                <caption>TS Academy Full Stack Programme - First 4 Modules</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Module #</th>
+                        <th scope="col">Topic</th>
+                        <th scope="col">Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Module 1</td>
+                        <td>Intro to Full Stack</td>
+                        <td>1 Week</td>
+                    </tr>
+                    <tr>
+                        <td>Module 2</td>
+                        <td>Web & HTML Fundamentals</td>
+                        <td>1 Week</td>
+                    </tr>
+                    <tr>
+                        <td>Module 3</td>
+                        <td>HTML Essentials & Media</td>
+                        <td>1 Week</td>
+                    </tr>
+                    <tr>
+                        <td>Module 4</td>
+                        <td>CSS Fundamentals</td>
+                        <td>2 Weeks</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total Duration (Current Phase)</td>
+                        <td>5 Weeks</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Practiced by Joseph E Haruna</p>
+    </footer>
+</body>
+
+</html>
